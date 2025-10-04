@@ -1,0 +1,13 @@
+[project]
+name = "aisd"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.14.2",
+    "html5lib>=1.1",
+    "lxml>=6.0.2",
+    "pandas>=2.3.3",
+    "requests>=2.32.5",
+]
